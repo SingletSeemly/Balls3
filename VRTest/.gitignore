@@ -3,4 +3,5 @@
 /[Oo]bj/
 /[Bb]uild/
 /[Logs]/
-/[UserSettings]/
+/[UserSettings]/\
+/[Tt]emp/
