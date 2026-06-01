@@ -1,0 +1,13 @@
+:root {
+}
+
+.MainMenu {
+}
+
+.ButtonPress:active {
+    opacity: 0.75;
+}
+
+.ButtonHover:hover {
+    scale: 1.2 1.2 1.2;
+}

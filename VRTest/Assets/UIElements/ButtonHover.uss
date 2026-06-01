@@ -1,0 +1,6 @@
+:root {
+}
+
+.buttonhover:hover {
+    -unity-background-image-tint-color: rgb(255, 0, 0);
+}

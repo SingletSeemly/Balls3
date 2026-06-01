@@ -1,0 +1,18 @@
+:root {
+}
+
+.Style {
+    border-top-left-radius: 33px;
+    border-top-right-radius: 33px;
+    border-bottom-right-radius: 33px;
+    border-bottom-left-radius: 33px;
+    transition-duration: 0.3s;
+}
+
+.Style:hover {
+    background-color: rgb(130, 255, 52);
+}
+
+.StyleEnlarge:hover {
+    scale: 1.25 1.25 1.25;
+}

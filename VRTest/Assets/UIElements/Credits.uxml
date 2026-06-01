@@ -1,0 +1,7 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UIElements/MainMenu.uss?fileID=7433441132597879392&amp;guid=61884097a4a963749ab58d825822065b&amp;type=3#MainMenu"/>
+    <ui:VisualElement style="flex-grow: 1; color: rgb(255, 255, 255); background-color: rgba(0, 0, 0, 0.808); font-size: 37px; align-items: center;">
+        <ui:Label text="Credits:&#10;&#10;Miguel Isiah Biyo&#10;Maria Angelica Dacanay&#10;Mark Lheonard Resma&#10;Paul Benedict Rogado" style="align-items: auto; -unity-text-align: upper-center; justify-content: flex-start; top: auto; height: auto;"/>
+        <ui:Button text="Return" name="Back" class="ButtonPress ButtonHover" style="align-items: center; top: auto; color: rgb(0, 0, 0);"/>
+    </ui:VisualElement>
+</ui:UXML>

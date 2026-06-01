@@ -1,0 +1,23 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UIElements/MainMenu.uss?fileID=7433441132597879392&amp;guid=61884097a4a963749ab58d825822065b&amp;type=3#MainMenu"/>
+    <ui:VisualElement style="flex-grow: 1; background-color: rgba(0, 0, 0, 0.765); opacity: 1;">
+        <ui:VisualElement style="flex-grow: 1; position: absolute; height: 295px; width: 843px; top: 111px; flex-direction: row; align-items: stretch; justify-content: center; align-self: auto; align-content: stretch; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0; flex-shrink: 1; flex-basis: auto; color: rgb(255, 255, 255);">
+            <ui:VisualElement name="Save1" style="flex-grow: 1; background-color: rgba(255, 255, 255, 0); width: auto; margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; flex-direction: column; flex-wrap: nowrap; align-items: center; opacity: 1;">
+                <ui:Label text="Tape 1" style="font-size: 25px;"/>
+                <ui:Button text="" style="height: 202px; width: 254px;"/>
+                <ui:Button text="Delete" name="Button" class="ButtonHover ButtonPress" style="opacity: 1; bottom: 0; color: rgb(0, 0, 0);"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="Save2" style="flex-grow: 1; background-color: rgba(255, 255, 255, 0); width: auto; margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; flex-direction: column; flex-wrap: nowrap; align-items: center; opacity: 1;">
+                <ui:Label text="Tape 2&#10;" style="font-size: 25px;"/>
+                <ui:Button text="" style="height: 202px; width: 254px;"/>
+                <ui:Button text="Delete&#10;" class="ButtonHover ButtonPress" style="opacity: 1; bottom: 0; color: rgb(0, 0, 0);"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="Save3" style="flex-grow: 1; background-color: rgba(255, 255, 255, 0); width: auto; margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; flex-direction: column; flex-wrap: nowrap; align-items: center; opacity: 1;">
+                <ui:Label text="Tape 3&#10;" style="font-size: 25px;"/>
+                <ui:Button text="" style="height: 202px; width: 254px;"/>
+                <ui:Button text="Delete&#10;" class="ButtonHover ButtonPress" style="opacity: 1; bottom: 0; color: rgb(0, 0, 0);"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:Button text="Back&#10;" name="Back" class="ButtonPress ButtonHover" style="position: absolute; width: 160px; height: 52px; top: 30px; left: 637px; font-size: 28px;"/>
+    </ui:VisualElement>
+</ui:UXML>
